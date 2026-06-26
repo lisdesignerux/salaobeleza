@@ -1,0 +1,40 @@
+@charset "utf-8";
+/* CSS Document */
+
+.vantangens-bg{
+	background: #000000;
+}
+
+.vantagens{
+	padding-top: 120px;
+	padding-bottom: 120px;
+}
+
+.vantagens h2{
+	margin-bottom: 60px;
+}
+
+.vantagens h3
+.vantagens img{
+	margin-bottom: 9px;
+}
+
+.vantagens ul{
+	display: grid;
+	/*cria um layout responsivo sem precisar de @media*/
+	grid-template-columns: repeat(auto-fit, minmax(280px, max-content));
+	gap: 40px 80px;
+}
+
+@media (max-width: 800px){
+	.vantagens{
+		padding-bottom: 60px;
+		padding-top: 60px;
+	}
+	
+	.vantagens h2{
+		margin-bottom: 40px
+	}
+	
+	
+}

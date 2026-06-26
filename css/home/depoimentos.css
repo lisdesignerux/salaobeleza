@@ -1,0 +1,44 @@
+@charset "utf-8";
+/* CSS Document */
+
+.depoimento{
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	background-color:#E0E0E0;
+}
+
+.depoimento img{
+	width: 100%;
+	height: 100%;
+	/*object-fit: cover só para imagem que pode ser cortada*/
+	object-fit: cover;
+}
+
+.depoimento-conteudo{
+	padding: 50px 50px 80px 80px;
+	align-self: center;
+}
+
+.depoimento p{
+	font-family: "Merriweather", serif;
+	font-style: italic;
+	margin-bottom: 32px;
+	font-weight: bold;
+}
+
+@media (max-width: 800px) {
+	.depoimento{
+		grid-template-columns: 1fr;
+		text-align: center;
+	}
+	
+	.depoimento-conteudo{
+		padding: 40px 20px;
+		/*justify-self: center; não sei o que resolveu neste caso*/
+	}
+	
+	.depoimento img{
+		max-height: 200px;
+	}
+  
+}

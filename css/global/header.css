@@ -1,0 +1,72 @@
+@charset "utf-8";
+/* CSS Document */
+
+.header-bg{
+	background-color:#111111;
+}
+
+.header{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px;
+	max-width: 1160px;
+	/*box-sizing: border-box, faz com que assuma o valor total junto com o padding*/
+	box-sizing: border-box;
+	/*para alinhar ao centro do container tenho que usar margin auto*/
+	margin-left: auto;
+	margin-right: auto;
+	/*um gap, pois o menu e o logo estão grudados*/
+	gap: 20px;
+}
+
+/*agora vou falar com ul, pois quero que cada li esteja ao lado uma da outro*/
+.header-menu{
+	display: flex;
+	flex-wrap: wrap;
+	gap:40px;
+}
+
+/*falar com a*/
+.header-menu a{
+	padding: 16px 0px;
+	/*vou colocar como display: inline-block;, pois por padrão quando um elemento cai um em baixo do do outro como a lista o padding não pega direito, estes elementos são inline*/
+	display: inline-block;
+	font-size: 18px;
+	font-family: "Poppins";
+  	font-weight: 400;
+}
+
+.header-menu a:hover{
+	text-decoration:underline;
+	text-decoration-color:#868484;
+	text-decoration-style: double;
+}
+
+
+
+@media (max-width: 800px) {
+ /*.header-menu {
+    gap: 20px;
+  }*/
+  .header-menu a {
+    background: #111111;
+    padding: 12px 16px;
+    border-radius: 4px;
+  }
+  .header-menu a:hover {
+    background-color: #2e2e2e;
+  }
+  
+}
+
+@media (max-width: 600px) {
+  .header-menu {
+    gap: 12px;
+  }
+  .header-menu a {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}

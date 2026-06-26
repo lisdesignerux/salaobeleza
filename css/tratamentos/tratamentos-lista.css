@@ -1,0 +1,72 @@
+@charset "utf-8";
+/* CSS Document */
+
+.tratamentos-lista{
+	padding-top: 30px;
+	padding-bottom: 120px;
+	color: #7f6249;
+	
+}
+
+.tratamentos-lista h2{
+	margin-bottom: 40px;
+	/*colocar o h2 alinhado com o container de cima*/
+	max-width: 1200px;
+	padding-left: 20px;
+	padding-right: 20px;
+	/*border-sizing para somar os paddings e ficar com 1200 no máximo*/
+	box-sizing: border-box;
+	margin-left: auto;
+	margin-right: auto;	
+	
+}
+
+
+.tratamentos-lista ul{
+	display: flex;
+	gap: 40px;
+	padding: 0 20 20px 20pxpx;
+	max-width: 1400px;
+	/*definir margens para centralizar*/
+	margin-left: auto;
+	margin-right: auto;
+	/*vai criar no celular um swap horizontal*/
+	overflow-x: auto;
+	
+}
+
+.tratamentos-lista li{
+	min-width: 280px;
+	flex: 1;
+}
+
+
+/* se eu der tab da para ver que o a com imagem etc não é um elemento de bloco, para isto colocar display block assim pega todos juntos*/
+.tratamentos-lista a{
+	display: block;
+}
+
+.tratamentos-lista img{
+	margin-bottom: 16px;
+}
+
+.tratamentos-lista h3{
+	margin-bottom: 8px;
+	background-color:beige;
+	text-align: center;
+}
+
+
+
+
+@media (max-width: 800px) {
+	.tratamentos-lista{
+		padding-bottom: 40px;
+	}
+	
+	.tratamentos-lista ul{
+		gap: 20px;
+		
+		
+	}
+}

@@ -1,0 +1,10 @@
+@charset "utf-8";
+/* CSS Document */
+
+#orcamento{
+	background: linear-gradient(#000000 600px, #ffffff 0px);
+}
+
+label{
+	color:white;
+}

@@ -1,0 +1,19 @@
+@charset "utf-8";
+/* CSS Document */
+
+/*segundo o menu do figma foi definido que cor 0 é o branco*/
+.cor-0{
+	color: #ffffff;
+}
+
+.cor-1{
+	color:#747474;
+}
+
+.cor-2{
+	color: #DDDDDD;
+}
+
+.cor-3{
+	color:#8B7340;
+}

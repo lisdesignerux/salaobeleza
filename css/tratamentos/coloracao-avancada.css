@@ -1,0 +1,93 @@
+@charset "utf-8";
+/* CSS Document */
+
+.coloracao-bg{
+	background-color: #2F2F2F;
+	box-shadow: inset 0 60px #ffffff, inset 0 -60px #ffffff;
+}
+
+.coloracao{
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 40px;
+	
+}
+
+
+.coloracao-vantagens {
+  display: flex;
+  gap: 40px;
+}
+
+.coloracao-vantagens h3 {
+  margin-bottom: 8px;
+	/*não deixa quebrar o conteúdo entrega de produtos*/
+  width: max-content;
+}
+
+.coloracao-vantagens img {
+  width: 24px;
+  margin-bottom: 8px;
+}
+
+.coloracao-imagem img{
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	/*foto alinhada a esquerda para cortar a partir da direita*/
+	object-position: left;
+}
+
+.coloracao-conteudo{
+	padding-top: 120px;
+	padding-bottom: 120px;
+}
+
+/*Sinal de > para dizer que só é este span, se tiver outro não pega*/
+.coloracao-conteudo > span{
+	/*o span é um elemento em inline por padrão, colocar ele como block, se não não pega o margin-bottom*/
+	display: block;
+	margin-bottom: 20px;
+	
+}
+
+.coloracao-conteudo > h2{
+	margin-bottom: 32px;
+	
+}
+
+/*Sinal de > para dizer que só é este p*/
+.coloracao-conteudo > p{
+	margin-bottom: 20px;
+}
+
+.coloracao a{
+	margin-bottom: 80px;
+}
+
+
+@media (max-width: 800px) {
+  .coloracao-bg {
+	  /*????*/
+    box-shadow: initial;
+  }
+  .coloracao {
+    grid-template-columns: 1fr;
+  }
+  .coloracao-conteudo {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .coloracao-imagem {
+    display: none;
+  }
+  .coloracao a {
+    margin-bottom: 60px;
+  }
+}
+
+@media (max-width: 600px) {
+  .coloracao-vantagens {
+    flex-direction: column;
+  }
+}

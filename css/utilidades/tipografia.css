@@ -1,0 +1,45 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+.texto-grande{
+	font-size: 64px;
+	line-height: 72px;
+	font-family: "Poppins";
+  	font-weight: 500;
+}
+
+.texto-grande-medio{
+	font-size: 42px;
+	line-height: 52px;
+	font-family: "Poppins";
+  	font-weight: 500;
+}
+
+.texto-medio{
+	font-size: 24px;
+	line-height: 36px;
+}
+
+.texto-pequeno{
+	font-size: 20px;
+	line-height: 30px;
+}
+
+.texto-mini{
+	font-size: 16px;
+	line-height: 26px;
+}
+
+.texto-normal{
+	font-size: 32px;
+	line-height: 42px;
+	font-family: "Poppins";
+  	font-weight: 500;
+}
+
+.altura{
+	line-height: 24px;
+}
+
+
