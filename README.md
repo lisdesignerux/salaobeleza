@@ -1,0 +1,2 @@
+# salaobeleza
+Salão de beleza
